@@ -1,0 +1,17 @@
+<!-- app.component.html -->
+<div *ngIf="isLoggedIn; else loginTemplate">
+  <h2>Welcome back, user!</h2>
+</div>
+
+<ng-template #loginTemplate>
+  <h2>Please log in to continue.</h2>
+</ng-template>
+
+<!-- app.component.html -->
+<ng-template #greeting >
+  <p>Hello, !</p>
+</ng-template>
+
+<!-- Reuse the same template with different contexts -->
+<div *ngTemplateOutlet="greeting;"></div>
+<div *ngTemplateOutlet="greeting;"></div>

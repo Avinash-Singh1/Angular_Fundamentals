@@ -1,0 +1,24 @@
+<!-- app.component.html -->
+<ng-container *ngIf="isLoggedIn; else guest">
+  <h2>Welcome, {{ username }}!</h2>
+  <p>You have access to your dashboard.</p>
+</ng-container>
+
+<ng-template #guest>
+  <h2>Please log in to continue.</h2>
+</ng-template>
+
+
+<ng-container *ngIf="items.length > 0; else emptyList">
+    <ul>
+        <ng-container *ngFor="let i of items">
+            <li>
+                {{i}}
+            </li>
+        </ng-container>
+    </ul>
+</ng-container>
+
+<ng-template #emptyList>
+    <p>No Items Available.</p>
+</ng-template>

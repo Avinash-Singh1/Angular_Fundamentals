@@ -1,0 +1,17 @@
+<p>child works!</p>
+
+<h2>Hello world {{product}}</h2>
+
+ <div>User: {{ userdata?.name }} ({{ userdata?.age }})</div>
+<ul  *ngFor="let skill of skills">
+      <li>{{ skill }}</li>
+</ul>
+<button (click)="notifyParent()" >Click me</button>
+<button (click)="notifyName2Parent()" >Click Name</button>
+<button (click)="selectUser()" >Select User</button>
+
+
+<hr>
+ <button (click)="decrement()">-</button>
+    {{count}}
+    <button (click)="increment()">+</button>
