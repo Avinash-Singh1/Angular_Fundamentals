@@ -8,7 +8,7 @@ import { ReplaysubjectValueComponent } from './components/replaysubject-value/re
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet,UserComponent,SubjectsvalueComponent,ObservablevalueComponent,BehavioursubjectvalueComponent,ReplaysubjectValueComponent],
+  imports: [UserComponent,SubjectsvalueComponent,ObservablevalueComponent,BehavioursubjectvalueComponent,ReplaysubjectValueComponent],
   templateUrl: './app.component.html',
   styleUrl: './app.component.css'
 })
